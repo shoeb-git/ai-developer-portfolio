@@ -1,0 +1,57 @@
+import { portfolioSchema } from "../schema";
+
+export const examplePortfolio = portfolioSchema.parse({
+  fixture: true,
+  profile: {
+    status: "ready",
+    name: "Example Engineer",
+    role: "Software Engineer",
+    location: "Example City",
+    email: "example@example.com",
+    summary: "Example Engineer is a fictional candidate used only to check layouts and behavior. This is not a real candidate.",
+    availability: "Example availability",
+    focus: ["TypeScript", "PostgreSQL"],
+    targetRoles: ["Software Engineer"],
+    links: [],
+    resumePdf: null,
+    skills: [
+      { group: "Languages", items: ["TypeScript", "Python", "SQL"] },
+      { group: "Platforms", items: ["PostgreSQL", "Next.js"] },
+    ],
+  },
+  experience: [
+    {
+      id: "fixture-labs",
+      company: "Fictional Labs",
+      title: "Product Engineer",
+      start: "2024",
+      end: null,
+      location: "Example City",
+      summary: "Fictional engineering role used only for fixture testing.",
+      highlights: ["Built a TypeScript export pipeline on PostgreSQL."],
+      skills: ["TypeScript", "PostgreSQL"],
+      projectSlugs: ["civic-ledger"],
+    },
+  ],
+  projects: [
+    {
+      slug: "civic-ledger",
+      title: "Civic Ledger",
+      year: "2025",
+      summary: "A fictional billing export project.",
+      featured: true,
+      role: "Product engineer",
+      problem: "Fictional municipal teams needed a reliable export workflow.",
+      architecture: "A TypeScript service used PostgreSQL-backed records.",
+      technologies: ["TypeScript", "PostgreSQL"],
+      implementation: "Built a monthly export pipeline and validation checks.",
+      challenges: ["Kept fictional fixture data clearly separated from real content."],
+      outcomes: ["Shipped the monthly export pipeline for Civic Ledger."],
+      screenshots: [],
+      github: null,
+      demo: null,
+      decisions: [],
+    },
+  ],
+  writing: [],
+});
